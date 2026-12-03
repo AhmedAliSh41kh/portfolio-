@@ -108,6 +108,7 @@ nav.subsection a[aria-current="page"]{color:var(--white);background:var(--navy-2
 .article figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
 .article figcaption{color:var(--gray-dim);font-size:.92rem;margin-top:.5rem}
 .dl{margin:0 0 1rem}
+.pdfonly{display:none}
 iframe.doc{height:92vh;min-height:42rem}
 .tabs + section.pdf{padding-top:1rem}
-@media (max-width:640px){.dd .menu{display:none!important}.tabs{gap:1.25rem}}
+@media (max-width:640px){.dd .menu{display:none!important}.pdfonly{display:block}}
